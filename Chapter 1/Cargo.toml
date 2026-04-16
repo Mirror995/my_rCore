@@ -1,0 +1,12 @@
+[package]
+name = "rCore"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "rCore" # 换成你项目的名字
+path = "src/main.rs"
+test = false  # 关键：告诉 Cargo 这个二进制文件不参与默认测试
+bench = false
